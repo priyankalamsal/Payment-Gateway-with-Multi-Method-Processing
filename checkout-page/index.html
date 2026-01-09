@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Checkout</title>
+</head>
+<body>
+
+<h2 data-test-id="payment-method-selection">Choose Payment Method</h2>
+
+<!-- UPI FORM -->
+<div data-test-id="upi-form">
+  <h3>UPI Payment</h3>
+  <input id="upi-vpa" placeholder="Enter VPA" />
+  <button onclick="payUPI()">Pay via UPI</button>
+</div>
+
+<!-- CARD FORM -->
+<div data-test-id="card-form">
+  <h3>Card Payment</h3>
+  <input id="card-number" placeholder="Card Number" />
+  <input id="card-expiry" placeholder="MM/YY" />
+  <button onclick="payCard()">Pay via Card</button>
+</div>
+
+<!-- STATES -->
+<div data-test-id="payment-processing" style="display:none;">
+  Processing payment...
+</div>
+
+<div data-test-id="payment-success" style="display:none;">
+  Payment Successful!!
+</div>
+
+<div data-test-id="payment-failure" style="display:none;">
+  Payment Failed !!!
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
